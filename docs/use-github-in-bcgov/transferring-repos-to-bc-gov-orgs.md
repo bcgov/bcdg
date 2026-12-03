@@ -47,7 +47,7 @@ Use the GitHub 'transfer' function on your repository. If you have many reposito
 
 ### Transfer to the bcgov-c organization
 
-Only the Developer Experience team has permission to transfer repositories into the [bcgov-c](https://github.com/bcgov-c) organization. Coordinate the transfer by [opening a service request ticket](https://citz-do.atlassian.net/servicedesk/customer/portal/2/group/9/create/294).
+Only the Developer Experience team has permission to transfer repositories into the [bcgov-c](https://github.com/bcgov-c) organization. Coordinate the transfer by [opening a service request ticket](https://citz-do.atlassian.net/servicedesk/customer/portal/2).
 
 ### Reverting
 
@@ -93,7 +93,7 @@ Here are some actions you should consider – not all will apply to everyone.
 
 ## Transfer
 
-* Arrange for [transfer with the Developer Experience team](https://citz-do.atlassian.net/servicedesk/customer/portal/2/group/9/create/294), if necessary
+* Arrange for [transfer with the Developer Experience team](https://citz-do.atlassian.net/servicedesk/customer/portal/2), if necessary
 
 ## After migration
 
