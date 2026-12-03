@@ -48,7 +48,7 @@ New GitHub App installations into the bcgov or bcgov-c orgs require a STRA asses
 
 The Atlassian (JIRA) GitHub App is installed in the bcgov and bcgov-c orgs for select repos.
 
-Use the "I want to connect JIRA to GitHub" ticket in the [DevX JSM portal](https://citz-do.atlassian.net/servicedesk/customer/portal/2/)to connect your JIRA with bcgov or bcgov-c.
+Use the "I want to connect JIRA to GitHub" ticket in the [DevX JSM portal](https://citz-do.atlassian.net/servicedesk/customer/portal/2/) to connect your JIRA with bcgov or bcgov-c.
 
 If your JIRA site is already connected to GitHub use the "I want to install an application in a repository" ticket in the [DevX JSM portal](https://citz-do.atlassian.net/servicedesk/customer/portal/2/) to request access for your repo.
 
