@@ -1,7 +1,7 @@
 # Onboarding guide: Microsoft Teams webhook integration 
 
 ## Access requirements 
-[Open a ticket](https://citz-do.atlassian.net/servicedesk/customer/portal/2/group/9/create/561) to request access to the Relay app and the [n8n](https://n8n.developer.gov.bc.ca/) instance.
+[Open a ticket](https://citz-do.atlassian.net/servicedesk/customer/portal/2) to request access to the Relay app and the [n8n](https://n8n.developer.gov.bc.ca/) instance.
 
 **Required access**
 

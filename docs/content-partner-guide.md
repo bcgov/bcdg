@@ -10,7 +10,7 @@ Use this guide if your B.C. government team wants to publish technical documenta
 
 Or
 
-- You can [create a request ticket](https://citz-do.atlassian.net/servicedesk/customer/portal/2/group/9/create/764) when your documentation is ready for initial publication or you need changes to an existing publishing configuration
+- You can [create a request ticket](https://citz-do.atlassian.net/servicedesk/customer/portal/2) when your documentation is ready for initial publication or you need changes to an existing publishing configuration
 
 ## About DevHub
 
@@ -170,7 +170,7 @@ flowchart TD
     class D,E,F coordination
     class G ready
 
-    click D "https://citz-do.atlassian.net/servicedesk/customer/portal/2/group/9/create/764" "Create a TechDocs setup request" _blank
+    click D "https://citz-do.atlassian.net/servicedesk/customer/portal/2" "Create a TechDocs setup request" _blank
 ```
 
 #### Add or update your DevHub catalog entry

@@ -78,7 +78,7 @@ Before requesting a new channel, review the [Developer Community Channel Directo
 All new public channels must be requested through a Jira Service Management JSM form.
 
 !!! abstract "New public channel" 
-    You can request a new public channel in the Developer Community by submitting this [form](https://citz-do.atlassian.net/servicedesk/customer/portal/2/group/9/create/528)
+    You can request a new public channel in the Developer Community by submitting a request in the [DevX JSM portal](https://citz-do.atlassian.net/servicedesk/customer/portal/2/)
 
 In the form, you will be asked to provide:
 
@@ -107,7 +107,7 @@ Once approved or [declined](../developer-community/acceptance-criteria.md#guidan
 You can request changes to an existing channel through a Jira Service Management form.
 
 !!! abstract "Make a change in a public channel"
-    You can request a change in an existing public channel in the Developer Community by submitting this [form](https://citz-do.atlassian.net/servicedesk/customer/portal/2/group/9/create/660)
+    You can request a change in an existing public channel in the Developer Community by submitting a request in the [DevX JSM Portal](https://citz-do.atlassian.net/servicedesk/customer/portal/2)
 
 In the form, you will be asked to provide: 
 
