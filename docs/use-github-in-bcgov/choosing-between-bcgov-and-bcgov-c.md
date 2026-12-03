@@ -109,9 +109,7 @@ If your repository requires restricted access based on the criteria above, reque
 
 **Request a private repository:**
 
-Use the form below and include a brief explanation of why the repository requires restricted access: 
-
-- [I want to create a private repository in bcgov-c - Developer Experience - Jira Service Management](https://citz-do.atlassian.net/servicedesk/customer/portal/2/group/6/create/60)
+Use the "I want to create a private repository in bcgov-c" ticket in the [Developer Experience - Jira Service Management](https://citz-do.atlassian.net/servicedesk/customer/portal/2/) portal. Include a brief explanation of why the repository requires restricted access.
 
 
 ## Easy flowchart guide
