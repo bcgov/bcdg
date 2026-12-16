@@ -16,8 +16,7 @@ This model helps support:
 
 ## 1. GitHub / Microsoft
 
-!!! note
-    The Government of British Columbia operates under a valid GitHub agreement and remains compliant with the applicable GitHub terms and conditions. As long as the current contract remains in effect, the service cannot be replaced or substituted outside of the terms and obligations established under that agreement. Refer to the [GitHub Customer Agreements](https://github.com/customer-terms) and [GitHub Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+The Government of British Columbia operates under a valid GitHub agreement and remains compliant with the applicable GitHub terms and conditions. As long as the current contract remains in effect, the service cannot be replaced or substituted outside of the terms and obligations established under that agreement. Refer to the [GitHub Customer Agreements](https://github.com/customer-terms) and [GitHub Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
 
 **Role:** Platform provider  
 **Scope:** GitHub.com, GitHub Enterprise Cloud, Copilot, and platform services
