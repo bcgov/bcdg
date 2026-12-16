@@ -39,6 +39,7 @@ nav:
     - The design system: design-system/about-the-design-system.md
   - GitHub in the B.C. government:
       - B.C. Government GitHub Quick Reference: use-github-in-bcgov/quick-reference.md
+      - GitHub Shared Responsibility Model: use-github-in-bcgov/github-shared-responsibility-model.md
       - bcgov, bcgov-c, and SSO: use-github-in-bcgov/bc-government-organizations-in-github.md
       - Choosing between bcgov and bcgov-c: use-github-in-bcgov/choosing-between-bcgov-and-bcgov-c.md
       - SSO IDIR and technical guide: use-github-in-bcgov/github-transition-guide.md
