@@ -18,7 +18,7 @@ The B.C. Government works in the open, using [open development practices](https:
 
 There are two common approaches a team can take: 
 
-* **Throw it over the wall:** code that can be made availabe to others, but teams shouldn't make an open-ended committement to keep an active open-source project.
+* **Throw it over the wall:** code that can be made available to others, but teams shouldn't make an open-ended committement to keep an active open-source project.
 
 * **Create and run a sustainable project:** code that can be made available, then run as an active project, inclusive of accepting patches, soliciting code contributions, adding new maintainers, participating in user and developer forums, doing regular releases and more.
 
